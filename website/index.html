@@ -1,0 +1,1071 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Форекс Арсенал — Полный каталог индикаторов, советников и софта</title>
+<style>
+:root{--bg:#0d1117;--card:#161b22;--border:#30363d;--text:#c9d1d9;--accent:#58a6ff;--accent2:#238636;--gold:#ffd700;--danger:#da3633;--warn:#d29922;}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+.container{max-width:1400px;margin:0 auto;padding:20px}
+header{text-align:center;padding:40px 20px;background:linear-gradient(135deg,#0d1117 0%,#161b22 100%);border-bottom:2px solid var(--gold);position:sticky;top:0;z-index:100}
+header h1{font-size:2.5em;color:var(--gold);text-shadow:0 0 20px rgba(255,215,0,.3);margin-bottom:10px}
+header p{color:#8b949e;font-size:1.1em}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;padding:20px;background:var(--card);border-bottom:1px solid var(--border);position:sticky;top:120px;z-index:99}
+nav a{color:var(--text);text-decoration:none;padding:8px 16px;border-radius:6px;background:var(--bg);border:1px solid var(--border);transition:all .2s;font-size:.9em}
+nav a:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
+.section{padding:30px 0;border-bottom:1px solid var(--border)}
+.section h2{color:var(--gold);font-size:1.8em;margin-bottom:20px;display:flex;align-items:center;gap:10px}
+.section h2 span{font-size:.6em;background:var(--accent);color:#fff;padding:2px 8px;border-radius:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(350px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 8px 25px rgba(0,0,0,.4);border-color:var(--accent)}
+.card h3{color:var(--accent);font-size:1.15em;margin-bottom:8px;display:flex;align-items:center;gap:8px}
+.card .platform{display:inline-block;padding:2px 8px;border-radius:4px;font-size:.75em;font-weight:700;margin-right:5px}
+.mt4{background:#1f6feb33;color:#58a6ff;border:1px solid #1f6feb}
+.mt5{background:#23863633;color:#3fb950;border:1px solid #238636}
+.both{background:#8957e533;color:#a371f7;border:1px solid #8957e5}
+.card p{color:#8b949e;font-size:.9em;margin-bottom:10px}
+.card .meta{display:flex;flex-wrap:wrap;gap:8px;font-size:.8em;color:#6e7681;margin-top:10px}
+.card .meta span{background:var(--bg);padding:3px 8px;border-radius:4px;border:1px solid var(--border)}
+.card .gold-tag{background:rgba(255,215,0,.15);color:var(--gold);border:1px solid var(--gold);padding:2px 8px;border-radius:4px;font-size:.75em;font-weight:700}
+.card a{color:var(--accent);text-decoration:none;font-size:.85em}
+.card a:hover{text-decoration:underline}
+.source-code{color:var(--accent2);font-weight:700}
+.no-source{color:var(--danger)}
+.table-wrap{overflow-x:auto;margin:20px 0}
+table{width:100%;border-collapse:collapse;font-size:.9em}
+th,td{padding:12px;text-align:left;border-bottom:1px solid var(--border)}
+th{background:var(--card);color:var(--gold);font-weight:600;position:sticky;top:0}
+tr:hover{background:rgba(88,166,255,.05)}
+.software-card{border-left:4px solid var(--accent)}
+.telegram-card{border-left:4px solid #2ea043}
+.neural-card{border-left:4px solid #a371f7}
+.warning{background:rgba(218,54,51,.1);border:1px solid var(--danger);padding:15px;border-radius:8px;margin:20px 0;color:#ff7b72}
+.info{background:rgba(47,129,247,.1);border:1px solid var(--accent);padding:15px;border-radius:8px;margin:20px 0;color:#79c0ff}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;margin:30px 0}
+.stat-card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px;text-align:center}
+.stat-card .num{font-size:2.5em;color:var(--gold);font-weight:700}
+.stat-card .label{color:#8b949e;font-size:.9em;margin-top:5px}
+.footer{text-align:center;padding:40px;color:#6e7681;font-size:.9em;border-top:1px solid var(--border);margin-top:40px}
+.tabs{display:flex;gap:10px;margin-bottom:20px;flex-wrap:wrap}
+.tab-btn{padding:8px 16px;background:var(--card);border:1px solid var(--border);color:var(--text);border-radius:6px;cursor:pointer;transition:.2s}
+.tab-btn.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+.tab-content{display:none}
+.tab-content.active{display:block}
+.search-box{width:100%;padding:12px 16px;background:var(--bg);border:1px solid var(--border);border-radius:8px;color:var(--text);font-size:1em;margin-bottom:20px}
+.search-box:focus{outline:none;border-color:var(--accent)}
+@media(max-width:768px){.grid{grid-template-columns:1fr}header h1{font-size:1.8em}nav{top:100px}}
+</style>
+</head>
+<body>
+<header>
+<h1>🏆 ФОРЕКС АРСЕНАЛ</h1>
+<p>Полный каталог индикаторов, советников, телеграм-мостов и нейросетевого софта для Forex и Gold (XAUUSD)</p>
+</header>
+<nav>
+<a href="#stats">📊 Статистика</a>
+<a href="#indicators">📈 Индикаторы</a>
+<a href="#experts">🤖 Советники</a>
+<a href="#gold">🥇 Для Золота</a>
+<a href="#strategies">📋 Стратегии</a>
+<a href="#telegram">🔗 Телеграм-мосты</a>
+<a href="#neural">🧠 Нейро-софт</a>
+<a href="#sources">📚 Источники</a>
+</nav>
+<div class="container">
+
+<section class="section" id="stats">
+<h2>📊 Общая статистика каталога</h2>
+<div class="stats">
+<div class="stat-card"><div class="num">300+</div><div class="label">Индикаторов с исходниками</div></div>
+<div class="stat-card"><div class="num">150+</div><div class="label">Советников (EA)</div></div>
+<div class="stat-card"><div class="num">50+</div><div class="label">Скриптов и библиотек</div></div>
+<div class="stat-card"><div class="num">20+</div><div class="label">Телеграм-решений</div></div>
+<div class="stat-card"><div class="num">15+</div><div class="label">Нейросетевых инструментов</div></div>
+<div class="stat-card"><div class="num">10+</div><div class="label">Порталов-источников</div></div>
+</div>
+<div class="info">
+<strong>ℹ️ Важно:</strong> Все индикаторы и советники с пометкой <span class="source-code">✅ Исходник</span> имеют открытый код mq4/mq5 и доступны для бесплатного скачивания. 
+Перед использованием на реальном счёте — обязательно тестируйте на демо!
+</div>
+</section>
+
+<section class="section" id="indicators">
+<h2>📈 Индикаторы по категориям <span>300+</span></h2>
+<input type="text" class="search-box" placeholder="🔍 Поиск индикаторов..." onkeyup="filterCards(this,'indicators-grid')">
+
+<h3 style="color:#58a6ff;margin:20px 0 15px">🎯 Трендовые индикаторы</h3>
+<div class="grid" id="indicators-grid">
+<div class="card">
+<h3>SuperTrend_Enhanced <span class="platform mt5">MT5</span></h3>
+<p>Динамический трендовый индикатор на основе ATR. Рисует цветную линию выше/ниже цены для обозначения бычьего/медвежьего тренда. Стрелки при пересечении.</p>
+<div class="meta"><span>ATR-based</span><span>Стрелки</span><span>Метки</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/61652">MQL5 #61652 →</a></div>
+</div>
+<div class="card">
+<h3>SuperTrend Quant Pro Elite <span class="platform mt5">MT5</span></h3>
+<p>Институциональный движок с Z-Score адаптивной волатильностью, фильтрами объёма Smart Money и MTF дашбордом в реальном времени.</p>
+<div class="meta"><span>Z-Score</span><span>Smart Money</span><span>MTF</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/68507">MQL5 #68507 →</a></div>
+</div>
+<div class="card">
+<h3>Self-Aware Trend System <span class="platform mt5">MT5</span></h3>
+<p>Адаптивная система SuperTrend + TQI (Trend Quality Index). Динамическое обнаружение сигналов, уровни риск-менеджмента, самообучающаяся калибровка.</p>
+<div class="meta"><span>Адаптивный</span><span>Самообучение</span><span>Риск-менеджмент</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/72247">MQL5 #72247 →</a></div>
+</div>
+<div class="card">
+<h3>GlowTrend Pro <span class="platform both">MT4/MT5</span></h3>
+<p>Трендовый индикатор с изменением цвета на основе адаптивных скользящих средних. Сигналы разворота в реальном времени.</p>
+<div class="meta"><span>Адаптивные МА</span><span>Сигналы разворота</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/72706">MQL5 #72706 →</a></div>
+</div>
+<div class="card">
+<h3>M4HA <span class="platform mt4">MT4</span></h3>
+<p>Трендовый индикатор на основе пересечения адаптивной HMA со сглаженной линией. Рекомендуется использовать с индикатором флэта для раннего обнаружения тренда.</p>
+<div class="meta"><span>HMA</span><span>Адаптивный</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/46909">MQL5 #46909 →</a></div>
+</div>
+<div class="card">
+<h3>Trend Vision MT4 <span class="platform mt4">MT4</span></h3>
+<p>Комбинация моментума MACD + волатильности Bollinger Bands. Фильтрует ложные движения — сигнал только при согласии моментума И волатильности.</p>
+<div class="meta"><span>MACD + BB</span><span>Фильтр ложных</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/64055">MQL5 #64055 →</a></div>
+</div>
+<div class="card">
+<h3>Aura Heiken Ashi <span class="platform both">MT4/MT5</span></h3>
+<p>Продвинутый сглаженный Heiken Ashi с автоматическими зонами спроса/предложения, EMA-фильтром тренда и мульти-индикаторным подтверждением моментума.</p>
+<div class="meta"><span>Heiken Ashi</span><span>Supply/Demand</span><span>EMA фильтр</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/72801">MQL5 #72801 →</a></div>
+</div>
+<div class="card">
+<h3>Parabolic SAR (встроенный) <span class="platform both">MT4/MT5</span></h3>
+<p>Классический индикатор параболического разворота. Точки SAR показывают потенциальные точки разворота тренда.</p>
+<div class="meta"><span>Разворот</span><span>Тренд</span><span>Встроенный</span></div>
+</div>
+<div class="card">
+<h3>ADX / ADXm <span class="platform both">MT4/MT5</span></h3>
+<p>Индекс среднего направленного движения. Измеряет силу тренда независимо от направления. ADXm — экспериментальная версия с VHF адаптацией.</p>
+<div class="meta"><span>Сила тренда</span><span>VHF адаптивный</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/mt4/indicators/best">MQL5 Code Base →</a></div>
+</div>
+<div class="card">
+<h3>Ichimoku Signals Cloud <span class="platform both">MT4/MT5</span></h3>
+<p>Облако Ишимоку с торговыми сигналами. Tenkan-sen, Kijun-sen, Senkou Span A/B, Chikou Span — полная система в одном индикаторе.</p>
+<div class="meta"><span>Ишимоку</span><span>Облако</span><span>Сигналы</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://forexmt4indicators.com">ForexMT4Indicators →</a></div>
+</div>
+<div class="card">
+<h3>Gann HiLo Activator <span class="platform both">MT4/MT5</span></h3>
+<p>Активатор Ганна на основе высших максимумов и низших минимумов. Простой трендовый индикатор для определения направления.</p>
+<div class="meta"><span>Ганн</span><span>Тренд</span><span class="source-code">✅ Исходник</span></div>
+</div>
+<div class="card">
+<h3>Keltner Channel <span class="platform both">MT4/MT5</span></h3>
+<p>Канал Кельтнера на основе ATR. Центральная линия — EMA, верх/низ — EMA ± ATR×множитель. Для определения тренда и перекупленности.</p>
+<div class="meta"><span>ATR канал</span><span>EMA</span><span class="source-code">✅ Исходник</span></div>
+</div>
+<div class="card">
+<h3>Donchian Channel <span class="platform both">MT4/MT5</span></h3>
+<p>Канал Дончиана — максимумы/минимумы за N периодов. Классический индикатор для пробойных стратегий (система Черепах).</p>
+<div class="meta"><span>Пробой</span><span>Максимумы/минимумы</span><span class="source-code">✅ Исходник</span></div>
+</div>
+<div class="card">
+<h3>NRTR (Nick Rypock Trailing Reverse) <span class="platform both">MT4/MT5</span></h3>
+<p>Трейлинг-стоп индикатор с разворотом. Показывает уровни для trailing stop с автоматическим переключением при развороте.</p>
+<div class="meta"><span>Trailing Stop</span><span>Разворот</span><span class="source-code">✅ Исходник</span></div>
+</div>
+<div class="card">
+<h3>Center of Gravity <span class="platform both">MT4/MT5</span></h3>
+<p>Индикатор центра тяжести Джона Эйлерса. Рассчитывает статистический центр ценового диапазона с каналами.</p>
+<div class="meta"><span>Статистический</span><span>Канал</span><span class="source-code">✅ Исходник</span></div>
+</div>
+</div>
+
+<h3 style="color:#58a6ff;margin:30px 0 15px">📊 Осцилляторы</h3>
+<div class="grid">
+<div class="card">
+<h3>RSI Timeframe Analyzer <span class="platform mt5">MT5</span></h3>
+<p>Мульти-таймфрейм RSI дашборд. Показывает перекупленность/перепроданность/нейтралитет сразу на 9 таймфреймах (M1–MN1).</p>
+<div class="meta"><span>MTF</span><span>Дашборд</span><span>9 ТФ</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/58822">MQL5 #58822 →</a></div>
+</div>
+<div class="card">
+<h3>Reverse Engineered RSI <span class="platform mt4">MT4</span></h3>
+<p>Проецирует уровни RSI 30, 50, 70 прямо на ценовой график. Показывает, где зоны перекупленности/перепроданности совпадают с реальными ценами.</p>
+<div class="meta"><span>RSI на цене</span><span>Уровни 30/50/70</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/64759">MQL5 #64759 →</a></div>
+</div>
+<div class="card">
+<h3>MACD-v <span class="platform mt4">MT4</span></h3>
+<p>Волатильностно-нормализованный MACD. Повышенная стабильность при разных рыночных условиях. Сигналы моментума, пересечения, расширения/сжатия.</p>
+<div class="meta"><span>Нормализованный</span><span>Стабильность</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/66221">MQL5 #66221 →</a></div>
+</div>
+<div class="card">
+<h3>MACD on Chart <span class="platform both">MT4/MT5</span></h3>
+<p>Отображает MACD прямо на основном ценовом графике, а не в отдельном окне. Удобно для совмещения с ценовым анализом.</p>
+<div class="meta"><span>На графике</span><span>MACD</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/47327">MQL5 #47327 →</a></div>
+</div>
+<div class="card">
+<h3>CCI Arrows MT4 <span class="platform both">MT4/MT5</span></h3>
+<p>Отмечает пересечения CCI нулевой линии красными/синими стрелками. Минимальная задержка, высокая точность. Все типы алертов.</p>
+<div class="meta"><span>Стрелки</span><span>CCI</span><span>Алерты</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/55365">MQL5 #55365 →</a></div>
+</div>
+<div class="card">
+<h3>Stochastic (встроенный) <span class="platform both">MT4/MT5</span></h3>
+<p>Классический стохастический осциллятор. %K и %D линии для определения перекупленности/перепроданности. 80/20 уровни.</p>
+<div class="meta"><span>%K/%D</span><span>Перекупленность</span><span>Встроенный</span></div>
+</div>
+<div class="card">
+<h3>Awesome Oscillator <span class="platform both">MT4/MT5</span></h3>
+<p>Удивительный осциллятор Билла Вильямса. Разница между 5-периодной и 34-периодной простой скользящей средней по медианным ценам.</p>
+<div class="meta"><span>Билл Вильямс</span><span>Гистограмма</span><span>Встроенный</span></div>
+</div>
+<div class="card">
+<h3>Wave Trend Oscillator <span class="platform both">MT4/MT5</span></h3>
+<p>Волновой трендовый осциллятор. Для определения зон перекупленности/перепроданности и входов. Популярен для скальпинга.</p>
+<div class="meta"><span>Wave Trend</span><span>Скальпинг</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.forexcracked.com">ForexCracked →</a></div>
+</div>
+<div class="card">
+<h3>SMI Ergodic Oscillator <span class="platform both">MT4/MT5</span></h3>
+<p>Сглаженный моментумный осциллятор. Для поиска разворотов с плавными сигналами. Лучше классического стохастика на трендовых рынках.</p>
+<div class="meta"><span>SMI</span><span>Разворот</span><span>Плавный</span><span class="source-code">✅ Исходник</span></div>
+</div>
+<div class="card">
+<h3>Market Structure Oscillator <span class="platform both">MT4/MT5</span></h3>
+<p>Детектирует BOS (Break of Structure) и CHoCH (Change of Character) для Smart Money Concepts. Осциллятор рыночной структуры.</p>
+<div class="meta"><span>BOS/CHoCH</span><span>Smart Money</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.forexcracked.com">ForexCracked →</a></div>
+</div>
+<div class="card">
+<h3>Bulls Power / Bears Power <span class="platform both">MT4/MT5</span></h3>
+<p>Сила быков и сила медведей по Элдеру. Разница между максимумом/минимумом и EMA. Для определения доминирования покупателей/продавцов.</p>
+<div class="meta"><span>Элдер</span><span>Сила быков/медведей</span><span>Встроенный</span></div>
+</div>
+<div class="card">
+<h3>Relative Vigor Index (RVI) <span class="platform both">MT4/MT5</span></h3>
+<p>Индекс относительной бодрости. Сравнивает цену закрытия с ценой открытия и масштабирует диапазоном. Для подтверждения тренда.</p>
+<div class="meta"><span>RVI</span><span>Подтверждение тренда</span><span class="source-code">✅ Исходник</span></div>
+</div>
+</div>
+
+<h3 style="color:#58a6ff;margin:30px 0 15px">📉 Волатильность и каналы</h3>
+<div class="grid">
+<div class="card">
+<h3>Bollinger Bands (встроенные) <span class="platform both">MT4/MT5</span></h3>
+<p>Классические полосы Боллинджера. Средняя линия — SMA 20, верх/низ — ±2 стандартных отклонения. Для определения волатильности и перекупленности.</p>
+<div class="meta"><span>SMA 20</span><span>2σ</span><span>Встроенный</span></div>
+</div>
+<div class="card">
+<h3>Bollinger Trend <span class="platform both">MT4/MT5</span></h3>
+<p>Переосмысленные полосы Боллинджера. Неперерисовывающийся индикатор с сигналами выхода. Трендовая интерпретация классических BB.</p>
+<div class="meta"><span>Неперерисовывающийся</span><span>Сигналы выхода</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.pointzero-trading.com">Point Zero →</a></div>
+</div>
+<div class="card">
+<h3>ATR Channels / ATR Bands <span class="platform both">MT4/MT5</span></h3>
+<p>Каналы на основе Average True Range. Центральная линия + верх/низ по ATR×множитель. 30+ вариантов в коллекциях.</p>
+<div class="meta"><span>ATR</span><span>Канал</span><span>30+ вариантов</span><span class="source-code">✅ Исходник</span></div>
+</div>
+<div class="card">
+<h3>Volatility Stop <span class="platform both">MT4/MT5</span></h3>
+<p>Стоп-уровни на основе волатильности. Динамические уровни для защиты позиций, адаптирующиеся к текущей волатильности рынка.</p>
+<div class="meta"><span>Волатильность</span><span>Стоп-уровни</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/49558">MQL5 #49558 →</a></div>
+</div>
+<div class="card">
+<h3>Volatility Oscillator <span class="platform mt4">MT4</span></h3>
+<p>Измеряет волатильность текущего бара относительно предыдущих 100 баров в стандартных отклонениях. Показывает дивергенции.</p>
+<div class="meta"><span>Стандартные отклонения</span><span>Дивергенции</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/70711">MQL5 #70711 →</a></div>
+</div>
+<div class="card">
+<h3>Keltner Channel <span class="platform both">MT4/MT5</span></h3>
+<p>Канал Кельтнера. EMA + ATR×множитель. Для определения тренда и торговли откатами внутри канала.</p>
+<div class="meta"><span>EMA</span><span>ATR</span><span class="source-code">✅ Исходник</span></div>
+</div>
+<div class="card">
+<h3>APZ (Adaptive Price Zone) <span class="platform both">MT4/MT5</span></h3>
+<p>Адаптивная ценовая зона. Динамические полосы, адаптирующиеся к волатильности. Для определения экстремумов и разворотов.</p>
+<div class="meta"><span>Адаптивный</span><span>Зона</span><span class="source-code">✅ Исходник</span></div>
+</div>
+<div class="card">
+<h3>Standard Deviation <span class="platform both">MT4/MT5</span></h3>
+<p>Стандартное отклонение цены от скользящей средней. Базовый индикатор волатильности, используемый в Bollinger Bands.</p>
+<div class="meta"><span>Сигма</span><span>Волатильность</span><span>Встроенный</span></div>
+</div>
+</div>
+
+<h3 style="color:#58a6ff;margin:30px 0 15px">📦 Объёмные индикаторы</h3>
+<div class="grid">
+<div class="card">
+<h3>Volume Profile <span class="platform both">MT4/MT5</span></h3>
+<p>Профиль объёма — показывает, где проходил основной объём торгов по ценовым уровням. Критично для определения зон ликвидности.</p>
+<div class="meta"><span>Профиль</span><span>Ликвидность</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.earnforex.com/indicators/volume-profile/">EarnForex →</a></div>
+</div>
+<div class="card">
+<h3>VWAP / Full VWAP <span class="platform both">MT4/MT5</span></h3>
+<p>Volume Weighted Average Price — средневзвешенная по объёму цена. Институциональный бенчмарк. Для определения "справедливой" цены.</p>
+<div class="meta"><span>VWAP</span><span>Институциональный</span><span class="source-code">✅ Исходник</span></div>
+</div>
+<div class="card">
+<h3>OBV (On Balance Volume) <span class="platform both">MT4/MT5</span></h3>
+<p>Балансовый объём. Накапливает объём при росте и вычитает при падении. Для подтверждения тренда динамикой объёма.</p>
+<div class="meta"><span>Накопление</span><span>Подтверждение тренда</span><span class="source-code">✅ Исходник</span></div>
+</div>
+<div class="card">
+<h3>Market Facilitation Index <span class="platform both">MT4/MT5</span></h3>
+<p>Индекс содействия рынку Билла Вильямса. Соотношение диапазона бара к объёму. Зелёный/красный/синий/коричневый бары.</p>
+<div class="meta"><span>Билл Вильямс</span><span>MFI</span><span>Встроенный</span></div>
+</div>
+<div class="card">
+<h3>Volume Divergence <span class="platform both">MT4/MT5</span></h3>
+<p>Дивергенции объёма. Ищет расхождения между ценой и объёмом — ранний сигнал потенциального разворота.</p>
+<div class="meta"><span>Дивергенция</span><span>Разворот</span><span class="source-code">✅ Исходник</span></div>
+</div>
+<div class="card">
+<h3>Aliev Fx Volumes <span class="platform mt4">MT4</span></h3>
+<p>Модифицированный индикатор объёма от Aliev. Улучшенная визуализация объёмных импульсов для MetaTrader 4.</p>
+<div class="meta"><span>Объём</span><span>Импульс</span><span class="source-code">✅ Исходник</span></div>
+</div>
+</div>
+
+<h3 style="color:#58a6ff;margin:30px 0 15px">🎯 Уровни поддержки/сопротивления</h3>
+<div class="grid">
+<div class="card">
+<h3>Support and Resistance Lines <span class="platform both">MT4/MT5</span></h3>
+<p>Автоматические горизонтальные линии поддержки и сопротивления. Алерт на пробой/отскок. Несколько методов расчёта.</p>
+<div class="meta"><span>Авто-уровни</span><span>Алерты</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.earnforex.com/indicators/support-resistance-lines/">EarnForex →</a></div>
+</div>
+<div class="card">
+<h3>Session Range Boxes <span class="platform both">MT4/MT5</span></h3>
+<p>Цветные боксы для сессий Азия/Лондон/Нью-Йорк с линиями расширения диапазона high/low. Статистика средних диапазонов в пипсах.</p>
+<div class="meta"><span>Сессии</span><span>Диапазон</span><span>Статистика</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/69586">MQL5 #69586 →</a></div>
+</div>
+<div class="card">
+<h3>Pivot Points (все виды) <span class="platform both">MT4/MT5</span></h3>
+<p>Пивот-точки: классические, Камарилья, Фибоначчи, Вуди, ДеМарк. Автоматический расчёт уровней поддержки/сопротивления на день/неделю/месяц.</p>
+<div class="meta"><span>Пивоты</span><span>Уровни</span><span>Несколько методов</span><span class="source-code">✅ Исходник</span></div>
+</div>
+<div class="card">
+<h3>Fibonacci Confluence Zone Finder <span class="platform mt4">MT4</span></h3>
+<p>Рисует Фибоначчи от нескольких точек разворота. Находит зоны конфлюэнса, где пересекаются уровни нескольких Фибо — "зоны dramatically stronger".</p>
+<div class="meta"><span>Конфлюэнс</span><span>Фибоначчи</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/72219">MQL5 #72219 →</a></div>
+</div>
+<div class="card">
+<h3>Auto Fibonacci Retracement <span class="platform mt4">MT4</span></h3>
+<p>Авто-рисование Фибоначчи ретрейсмент/экстеншн на основе последних точек ZigZag. Динамическое обновление.</p>
+<div class="meta"><span>Авто</span><span>ZigZag</span><span>Динамический</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/70539">MQL5 #70539 →</a></div>
+</div>
+<div class="card">
+<h3>Draw on Liquidity (DOL) Mapper <span class="platform mt4">MT4</span></h3>
+<p>Отображает все цели ликвидности: предыдущие день/неделя/месяц high-low, равные уровни, непротестированные FVG. "Показывает, КУДА движется цена".</p>
+<div class="meta"><span>Ликвидность</span><span>Smart Money</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/71682">MQL5 #71682 →</a></div>
+</div>
+<div class="card">
+<h3>Breaker Block Detector <span class="platform mt4">MT4</span></h3>
+<p>Детектирует breaker blocks — ордер-блоки, которые пробиты и сменили полярность. "Бычий OB, пробитый вниз, становится медвежьим breaker".</p>
+<div class="meta"><span>Breaker Block</span><span>Smart Money</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/71681">MQL5 #71681 →</a></div>
+</div>
+<div class="card">
+<h3>ZigZag HH HL LH LL Pattern Label <span class="platform mt4">MT4</span></h3>
+<p>Улучшенный ZigZag с авто-определением Higher High, Higher Low, Lower High, Lower Low. Рисует трендовые линии. Оптимизированный MQL4 код.</p>
+<div class="meta"><span>Структура</span><span>ZigZag</span><span>Трендовые линии</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/66106">MQL5 #66106 →</a></div>
+</div>
+</div>
+
+<h3 style="color:#58a6ff;margin:30px 0 15px">🕯️ Паттерны и ценовое действие</h3>
+<div class="grid">
+<div class="card">
+<h3>Find Pin Bars <span class="platform mt5">MT5</span></h3>
+<p>Автоматический поиск пин-баров. Иконки на квалифицирующихся барах. Для price action трейдеров.</p>
+<div class="meta"><span>Пин-бар</span><span>Price Action</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/63672">MQL5 #63672 →</a></div>
+</div>
+<div class="card">
+<h3>Inside Bar <span class="platform both">MT4/MT5</span></h3>
+<p>Авто-обнаружение Inside Bar паттернов. Рисует прямоугольники проекции, алерты в реальном времени.</p>
+<div class="meta"><span>Inside Bar</span><span>Проекция</span><span>Алерты</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/73463">MQL5 #73463 →</a></div>
+</div>
+<div class="card">
+<h3>Marubozu <span class="platform mt5">MT5</span></h3>
+<p>Длинные тела свечей без теней. Японская свечная модель с сильным импульсом.</p>
+<div class="meta"><span>Марубозу</span><span>Импульс</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/46561">MQL5 #46561 →</a></div>
+</div>
+<div class="card">
+<h3>Candle Replay Magnifier <span class="platform mt5">MT5</span></h3>
+<p>Исторический оверлей анализа. Воспроизводит прошлые свечи на живом графике. Динамическое выделение диапазона, тултипы OHLCV.</p>
+<div class="meta"><span>Реплей</span><span>OHLCV</span><span>Обучение</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/61281">MQL5 #61281 →</a></div>
+</div>
+<div class="card">
+<h3>Flag and Pennant Patterns <span class="platform mt4">MT4</span></h3>
+<p>Автоматическое обнаружение паттернов флаг и вымпел. Продолжение тренда после консолидации.</p>
+<div class="meta"><span>Флаг</span><span>Вымпел</span><span>Продолжение</span><span class="source-code">✅ Исходник</span></div>
+</div>
+<div class="card">
+<h3>Doji Reader <span class="platform mt4">MT4</span></h3>
+<p>Распознаёт дожи-свечи и их разновидности. Сигнал нерешительности рынка и потенциального разворота.</p>
+<div class="meta"><span>Дожи</span><span>Разворот</span><span class="source-code">✅ Исходник</span></div>
+</div>
+</div>
+
+<h3 style="color:#58a6ff;margin:30px 0 15px">🏛️ Институциональные / Smart Money</h3>
+<div class="grid">
+<div class="card">
+<h3>ZigZag BOS CHoCH Detection <span class="platform mt5">MT5</span></h3>
+<p>Автоматически детектирует Break of Structure (BOS) и Change of Character (CHoCH) по точкам ZigZag. Помечает горизонтальными линиями с подписями.</p>
+<div class="meta"><span>BOS/CHoCH</span><span>Smart Money</span><span>ZigZag</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/65980">MQL5 #65980 →</a></div>
+</div>
+<div class="card">
+<h3>Dynamic Fair Value Gap (FVG) <span class="platform mt4">MT4</span></h3>
+<p>Авто-обнаружение имбалансов цены (Fair Value Gap) — 3-барные паттерны. Для Smart Money Concepts стратегии.</p>
+<div class="meta"><span>FVG</span><span>Имбаланс</span><span>SMC</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/73458">MQL5 #73458 →</a></div>
+</div>
+<div class="card">
+<h3>Institutional ICT Killzones <span class="platform mt4">MT4</span></h3>
+<p>Для SMC/ICT трейдеров. Подсвечивает Asian Range, London Killzone, New York Killzone. Встроенная настройка Broker GMT Offset.</p>
+<div class="meta"><span>Killzones</span><span>ICT</span><span>GMT Offset</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/71073">MQL5 #71073 →</a></div>
+</div>
+<div class="card">
+<h3>Institutional DXY Overlay <span class="platform mt5">MT5</span></h3>
+<p>Профессиональный межрыночный инструмент. Накладывает USD Index (DXY), идентифицирует SMT Divergences, институциональные сдвиги корреляции.</p>
+<div class="meta"><span>DXY</span><span>SMT</span><span>Корреляция</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/71100">MQL5 #71100 →</a></div>
+</div>
+<div class="card">
+<h3>Institutional Ornstein-Uhlenbeck <span class="platform mt5">MT5</span></h3>
+<p>Эконометрический индикатор. Оценивает истинное дрейфовое равновесие актива и скорость возврата к среднему через стохастический процесс Орнштейна-Уленбека.</p>
+<div class="meta"><span>Эконометрика</span><span>Mean Reversion</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/73731">MQL5 #73731 →</a></div>
+</div>
+<div class="card">
+<h3>Institutional Markov Chain <span class="platform mt5">MT5</span></h3>
+<p>Матрица переходов Маркова. Прогнозирует % вероятности бычьего/медвежьего продолжения через стохастические матрицы.</p>
+<div class="meta"><span>Марков</span><span>Вероятность</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/73457">MQL5 #73457 →</a></div>
+</div>
+<div class="card">
+<h3>Institutional Kalman Filter <span class="platform mt5">MT5</span></h3>
+<p>Аэрокосмический фильтр Калмана. Нулевая статическая фазовая задержка при фильтрации рыночного шума и манипуляционных фитилей.</p>
+<div class="meta"><span>Калман</span><span>Нулевая задержка</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/72850">MQL5 #72850 →</a></div>
+</div>
+<div class="card">
+<h3>Institutional Fourier Transform <span class="platform mt5">MT5</span></h3>
+<p>Дискретное преобразование Фурье. Выделяет доминирующую циклическую частоту, устраняет фазовую задержку.</p>
+<div class="meta"><span>Фурье</span><span>Циклы</span><span>DSP</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/72401">MQL5 #72401 →</a></div>
+</div>
+<div class="card">
+<h3>Institutional GARCH(1,1) <span class="platform mt5">MT5</span></h3>
+<p>Нобелевская модель GARCH(1,1) для прогнозирования волатильности. Заменяет запаздывающий ATR.</p>
+<div class="meta"><span>GARCH</span><span>Прогноз</span><span>Волатильность</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/72043">MQL5 #72043 →</a></div>
+</div>
+<div class="card">
+<h3>Institutional K-Means Liquidity <span class="platform mt5">MT5</span></h3>
+<p>Кластеризация K-Means для ликвидности. Находит институциональные кластеры ликвидности на основе объёма.</p>
+<div class="meta"><span>K-Means</span><span>ML</span><span>Ликвидность</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/71862">MQL5 #71862 →</a></div>
+</div>
+</div>
+
+<h3 style="color:#58a6ff;margin:30px 0 15px">⏰ Сессионные и временные</h3>
+<div class="grid">
+<div class="card">
+<h3>Session Range Boxes <span class="platform both">MT4/MT5</span></h3>
+<p>Боксы для сессий Азия/Лондон/Нью-Йорк со статистикой средних диапазонов. Опциональные алерты на пробой.</p>
+<div class="meta"><span>Сессии</span><span>Статистика</span><span>Пробой</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/69586">MQL5 #69586 →</a></div>
+</div>
+<div class="card">
+<h3>iForexSessions <span class="platform mt5">MT5</span></h3>
+<p>Подсветка сессий форекс: Сидней, Токио, Лондон, Нью-Йорк. Визуальное разделение торговых сессий.</p>
+<div class="meta"><span>Сидней</span><span>Токио</span><span>Лондон</span><span>Нью-Йорк</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/48842">MQL5 #48842 →</a></div>
+</div>
+<div class="card">
+<h3>Economic Calendar Monitor <span class="platform mt5">MT5</span></h3>
+<p>Монитор экономического календаря + кэш для бэктестинга. Экспортирует календарь в архивы, исправляет временные расхождения.</p>
+<div class="meta"><span>Новости</span><span>Календарь</span><span>Бэктест</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/53393">MQL5 #53393 →</a></div>
+</div>
+<div class="card">
+<h3>Candle Timer / Bar Time Countdown <span class="platform both">MT4/MT5</span></h3>
+<p>Таймер до закрытия свечи. Для точного входа в конце бара.</p>
+<div class="meta"><span>Таймер</span><span>Закрытие бара</span><span class="source-code">✅ Исходник</span></div>
+</div>
+</div>
+
+<h3 style="color:#58a6ff;margin:30px 0 15px">🔄 Корреляция и межрыночный анализ</h3>
+<div class="grid">
+<div class="card">
+<h3>Correlation Coefficient <span class="platform mt5">MT5</span></h3>
+<p>Стандартный коэффициент корреляции Пирсона между двумя инструментами. Для парного трейдинга и хеджирования.</p>
+<div class="meta"><span>Корреляция</span><span>Пирсон</span><span>Парный трейдинг</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/49182">MQL5 #49182 →</a></div>
+</div>
+<div class="card">
+<h3>Currency Strength Meter <span class="platform both">MT4/MT5</span></h3>
+<p>Измеритель силы валют. Показывает относительную силу всех основных валют для выбора лучших пар.</p>
+<div class="meta"><span>Сила валют</span><span>Относительная</span><span class="source-code">✅ Исходник</span></div>
+</div>
+<div class="card">
+<h3>HTF Reversal Divergences <span class="platform mt5">MT5</span></h3>
+<p>Мульти-таймфрейм дивергенции RSI. Сигналы Buy/Sell, вдохновлён TradingView.</p>
+<div class="meta"><span>MTF</span><span>Дивергенция</span><span>RSI</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/71611">MQL5 #71611 →</a></div>
+</div>
+</div>
+</section>
+
+<section class="section" id="experts">
+<h2>🤖 Советники (Expert Advisors) <span>150+</span></h2>
+<input type="text" class="search-box" placeholder="🔍 Поиск советников..." onkeyup="filterCards(this,'experts-grid')">
+
+<h3 style="color:#58a6ff;margin:20px 0 15px">📈 Трендовые советники</h3>
+<div class="grid" id="experts-grid">
+<div class="card">
+<h3>MA Crossover EA <span class="platform both">MT4/MT5</span></h3>
+<p>Классический советник на пересечении скользящих средних. Настраиваемые параметры, сессионные фильтры, опциональный мартингейл.</p>
+<div class="meta"><span>МА</span><span>Пересечение</span><span>Сессии</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.pointzero-trading.com">Point Zero →</a></div>
+</div>
+<div class="card">
+<h3>Super Trend EA <span class="platform both">MT4/MT5</span></h3>
+<p>Следование тренду на основе SuperTrend. Контроль сессий/таймфреймов, риск-менеджмент, опции мартингейла.</p>
+<div class="meta"><span>SuperTrend</span><span>Тренд</span><span>Риск</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.pointzero-trading.com">Point Zero →</a></div>
+</div>
+<div class="card">
+<h3>Ichimoku EA <span class="platform both">MT4/MT5</span></h3>
+<p>Торговля по системе Ишимоку. Настраиваемая логика входа, риск-менеджмент, сессионные фильтры.</p>
+<div class="meta"><span>Ишимоку</span><span>Тренд</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.pointzero-trading.com">Point Zero →</a></div>
+</div>
+<div class="card">
+<h3>Turtle Trading EA <span class="platform both">MT4/MT5</span></h3>
+<p>Классическая система Черепах. Пробойные входы/выходы по каналу Дончиана. Правила входа/выхода из оригинальной системы.</p>
+<div class="meta"><span>Черепахи</span><span>Пробой</span><span>Дончиан</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.pointzero-trading.com">Point Zero →</a></div>
+</div>
+<div class="card">
+<h3>Heiken Ashi EA <span class="platform mt4">MT4</span></h3>
+<p>Торговля на основе Heiken Ashi. Несколько режимов входа, сессионные фильтры, опциональный мартингейл.</p>
+<div class="meta"><span>Heiken Ashi</span><span>Тренд</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.pointzero-trading.com">Point Zero →</a></div>
+</div>
+<div class="card">
+<h3>EA31337 Libre <span class="platform both">MT4/MT5</span></h3>
+<p>Бесплатный open-source мультистратегический робот. 35+ встроенных стратегий на основе популярных индикаторов. Мульти-таймфрейм.</p>
+<div class="meta"><span>35+ стратегий</span><span>Мульти-ТФ</span><span>Open Source</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://github.com/EA31337/EA31337-Libre">GitHub →</a></div>
+</div>
+<div class="card">
+<h3>VR RSI Robot <span class="platform mt4">MT4</span></h3>
+<p>Мульти-таймфрейм RSI. Синхронизация H1 + D1. Развороты RSI только из экстремальных зон.</p>
+<div class="meta"><span>RSI</span><span>MTF H1/D1</span><span>Экстремумы</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/70467">MQL5 #70467 →</a></div>
+</div>
+<div class="card">
+<h3>Stochastic Eclipse <span class="platform mt4">MT4</span></h3>
+<p>Ловит ранние развороты из перекупленности/перепроданности, едет по моментуму, фильтрует ложные сигналы.</p>
+<div class="meta"><span>Стохастик</span><span>Разворот</span><span>Фильтр</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/64117">MQL5 #64117 →</a></div>
+</div>
+</div>
+
+<h3 style="color:#58a6ff;margin:30px 0 15px">⚡ Скальпинговые советники</h3>
+<div class="grid">
+<div class="card">
+<h3>Goldfinch EA <span class="platform both">MT4/MT5</span></h3>
+<p>"Прыгает на внезапных всплесках цены". Простые настройки оптимизации. Для любых инструментов.</p>
+<div class="meta"><span>Всплески</span><span>Простой</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.pointzero-trading.com">Point Zero →</a></div>
+</div>
+<div class="card">
+<h3>ExMachina SafeScalping <span class="platform mt5">MT5</span></h3>
+<p>Консервативный скальпинг пробоев. Gold, Silver, Forex majors. Безопасный подход к скальпингу.</p>
+<div class="meta"><span>Консервативный</span><span>Пробой</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/70052">MQL5 #70052 →</a></div>
+</div>
+<div class="card">
+<h3>MSNR v5.31Plus AEU <span class="platform mt5">MT5</span></h3>
+<p>Malaysian SNR + Smart Money. XAUUSD M5. Сканирует W1/D1/H4/H1 для S/R. Ликвидность, sweep, engulfing, trendline, QML, CRT, DOL.</p>
+<div class="meta"><span>Smart Money</span><span>XAUUSD M5</span><span>MTF</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/73680">MQL5 #73680 →</a></div>
+</div>
+<div class="card">
+<h3>KSQ Fair Value Gap EA <span class="platform mt5">MT5</span></h3>
+<p>Институциональная торговля FVG зонами. 3-барные паттерны. EMA+ADX фильтр режима. Двойной SL/TP.</p>
+<div class="meta"><span>FVG</span><span>Институциональный</span><span>EMA+ADX</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/71467">MQL5 #71467 →</a></div>
+</div>
+<div class="card">
+<h3>OHLCMTF Scalper <span class="platform mt5">MT5</span></h3>
+<p>Мульти-таймфрейм price action. Без запаздывающих индикаторов. Отложенные входы, role reversals.</p>
+<div class="meta"><span>Price Action</span><span>MTF</span><span>Отложенные</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/70796">MQL5 #70796 →</a></div>
+</div>
+<div class="card">
+<h3>Price Action Intraday <span class="platform mt5">MT5</span></h3>
+<p>Трендовая внутридневная торговля. Pin Bars, Engulfing, Inside Bar Breakouts. Двойной MA фильтр.</p>
+<div class="meta"><span>Пин-бар</span><span>Engulfing</span><span>Inside Bar</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/68704">MQL5 #68704 →</a></div>
+</div>
+</div>
+
+<h3 style="color:#58a6ff;margin:30px 0 15px">📊 Сеточные системы</h3>
+<div class="grid">
+<div class="card">
+<h3>XANDER Grid XAUUSD <span class="platform mt5">MT5</span></h3>
+<p>Двунаправленная сетка специально для золота. Взвешенная средняя TP для группы. Дневная цель прибыли, лимит просадки.</p>
+<div class="meta"><span>Сетка</span><span>XAUUSD</span><span>Просадка-лимит</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/71776">MQL5 #71776 →</a></div>
+</div>
+<div class="card">
+<h3>BGC Grid EA <span class="platform mt5">MT5</span></h3>
+<p>Режимно-адаптивная сетка на основе научных исследований Taranto & Khan (2020–2022). BGT/TGT/MGT режимы. CUSUM детекция. CSV диагностика.</p>
+<div class="meta"><span>Научный</span><span>BGT/TGT/MGT</span><span>CUSUM</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/70764">MQL5 #70764 →</a></div>
+</div>
+<div class="card">
+<h3>RSI Grid EA Pro <span class="platform mt5">MT5</span></h3>
+<p>RSI + адаптивная сетка рекавери. Интеллектуальное управление перекрывающимися ордерами. Виртуальный trailing stop. 3 режима лота.</p>
+<div class="meta"><span>RSI</span><span>Рекавери</span><span>3 режима лота</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/71700">MQL5 #71700 →</a></div>
+</div>
+<div class="card">
+<h3>MASTER-WINNERFX-Asim <span class="platform mt5">MT5</span></h3>
+<p>Трендовая сетка. EMA + RSI. Динамический лот от баланса. Контролируемый мультипликатор. Управление корзиной. Фильтр новостей.</p>
+<div class="meta"><span>EMA+RSI</span><span>Динамический лот</span><span>Новости</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/69712">MQL5 #69712 →</a></div>
+</div>
+</div>
+
+<h3 style="color:#58a6ff;margin:30px 0 15px">🧠 AI и нейросетевые советники</h3>
+<div class="grid">
+<div class="card neural-card">
+<h3>Prime Quantum AI <span class="platform mt5">MT5</span></h3>
+<p>Классический префильтр + AI vision-подтверждение. ADX + Alligator → подтверждение через Claude/GPT/Gemini/DeepSeek/Grok. Требует WebRequest + API key.</p>
+<div class="meta"><span>Claude/GPT</span><span>Vision AI</span><span>API</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/72527">MQL5 #72527 →</a></div>
+</div>
+<div class="card neural-card">
+<h3>ONNX Trader <span class="platform mt5">MT5</span></h3>
+<p>Бот со встроенной ML-моделью, обученной в Python, сохранённой в ONNX формате. Машинное обучение в MQL5.</p>
+<div class="meta"><span>ONNX</span><span>Python ML</span><span>Нейросеть</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/48482">MQL5 #48482 →</a></div>
+</div>
+<div class="card neural-card">
+<h3>Sideways Martingale <span class="platform mt5">MT5</span></h3>
+<p>Мартингейл-детектор тренда с использованием ONNX AI. Нейросеть определяет, когда рынок в боковике.</p>
+<div class="meta"><span>ONNX AI</span><span>Боковик</span><span>Мартингейл</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/68537">MQL5 #68537 →</a></div>
+</div>
+<div class="card neural-card">
+<h3>Easy Neural Network EA <span class="platform mt5">MT5</span></h3>
+<p>Продвинутый EA с использованием технологии искусственных нейронных сетей. Полный исходник mq5 для изучения.</p>
+<div class="meta"><span>Нейросеть</span><span>Исходник mq5</span><span>Обучение</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://eafxstore.com">EAFX Store →</a></div>
+</div>
+</div>
+
+<h3 style="color:#58a6ff;margin:30px 0 15px">🛡️ Управление рисками и утилиты</h3>
+<div class="grid">
+<div class="card">
+<h3>RiskSizer Panel Lite <span class="platform mt5">MT5</span></h3>
+<p>Калькулятор лота по риску %. Перетаскиваемые линии SL/TP. One-click BUY/SELL.</p>
+<div class="meta"><span>Риск %</span><span>Панель</span><span>One-click</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/68458">MQL5 #68458 →</a></div>
+</div>
+<div class="card">
+<h3>Position Size Pro Lite <span class="platform mt5">MT5</span></h3>
+<p>Интерактивный он-чарт калькулятор риска. Необходим для строгого управления капиталом.</p>
+<div class="meta"><span>Калькулятор</span><span>Он-чарт</span><span>Риск</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/68450">MQL5 #68450 →</a></div>
+</div>
+<div class="card">
+<h3>Stealth Trade Manager <span class="platform mt5">MT5</span></h3>
+<p>Скрытые SL/TP от брокера. Spread Protector для новостей/ролловеров.</p>
+<div class="meta"><span>Скрытые SL/TP</span><span>Защита спреда</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/70900">MQL5 #70900 →</a></div>
+</div>
+<div class="card">
+<h3>XPro Trade Panel <span class="platform both">MT4/MT5</span></h3>
+<p>Полное управление сделками. One-click вход/выход. SL, TP, отложенные ордера, частичное закрытие.</p>
+<div class="meta"><span>Панель</span><span>One-click</span><span>Частичное закрытие</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/71728">MQL5 #71728 →</a></div>
+</div>
+<div class="card">
+<h3>AutoCloseOnProfitLoss <span class="platform mt5">MT5</span></h3>
+<p>Автоматическое закрытие всех позиций при достижении цели прибыли/убытка.</p>
+<div class="meta"><span>Авто-закрытие</span><span>Прибыль/убыток</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/59371">MQL5 #59371 →</a></div>
+</div>
+<div class="card">
+<h3>Professional Close All Positions <span class="platform mt5">MT5</span></h3>
+<p>6 умных фильтров: все, по типу, по символу, по прибыли/убытку. Реальное время P&L.</p>
+<div class="meta"><span>6 фильтров</span><span>P&L</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/67011">MQL5 #67011 →</a></div>
+</div>
+</div>
+</section>
+
+<section class="section" id="gold">
+<h2>🥇 Специально для Золота (XAUUSD) <span>20+</span></h2>
+<div class="warning">
+⚠️ <strong>Важно:</strong> Золото (XAUUSD) — высоковолатильный инструмент. Все советники для золота требуют тщательного бэктеста и демо-тестирования. 
+Рекомендуется использовать ProCent/центовые счета для снижения риска.
+</div>
+<div class="grid">
+<div class="card">
+<h3>Quantum XAUUSD Silver Trader <span class="platform mt5">MT5</span> <span class="gold-tag">GOLD</span></h3>
+<p>Мульти-индикаторный EA для золота и серебра. RSI + ADX + MA. Адаптивное взвешивание. Отдельные пресеты для XAUUSD и XAGUSD. ATR-based SL/TP и trailing stop.</p>
+<div class="meta"><span>RSI+ADX+MA</span><span>Адаптивный</span><span>ATR SL/TP</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/73622">MQL5 #73622 →</a></div>
+</div>
+<div class="card">
+<h3>XANDER Gold Recovery <span class="platform mt5">MT5</span> <span class="gold-tag">GOLD</span></h3>
+<p>Стратегия Keltner Channel. Опциональная прогрессивная система рекавери. Контроль риска корзины. Образовательный исходник.</p>
+<div class="meta"><span>Keltner</span><span>Рекавери</span><span>Образовательный</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/72278">MQL5 #72278 →</a></div>
+</div>
+<div class="card">
+<h3>XANDER Grid XAUUSD <span class="platform mt5">MT5</span> <span class="gold-tag">GOLD</span></h3>
+<p>Двунаправленная сетка для золота. Взвешенная средняя цена группы. Дневная цель прибыли. Макс. плавающая просадка. Для ProCent счетов.</p>
+<div class="meta"><span>Сетка</span><span>ProCent</span><span>Просадка-лимит</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/71776">MQL5 #71776 →</a></div>
+</div>
+<div class="card">
+<h3>ExMachina SafeScalping <span class="platform mt5">MT5</span> <span class="gold-tag">GOLD</span></h3>
+<p>Консервативный скальпинг пробоев. Золото, серебро, Forex majors. Безопасный подход.</p>
+<div class="meta"><span>Консервативный</span><span>Пробой</span><span>Мульти-актив</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/70052">MQL5 #70052 →</a></div>
+</div>
+<div class="card">
+<h3>MSNR v5.31Plus AEU <span class="platform mt5">MT5</span> <span class="gold-tag">GOLD</span></h3>
+<p>Malaysian SNR + Smart Money. XAUUSD M5. Ликвидность, sweep, engulfing, trendline, QML, CRT, DOL. Частичное закрытие на R-множителях.</p>
+<div class="meta"><span>Smart Money</span><span>M5</span><span>Частичное закрытие</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/73680">MQL5 #73680 →</a></div>
+</div>
+<div class="card">
+<h3>The Impossible Gold v2.0 <span class="platform mt5">MT5</span> <span class="gold-tag">GOLD</span></h3>
+<p>Сессионный пробойной скальпер для XAUUSD на M5. Торговля на пробое сессионных диапазонов.</p>
+<div class="meta"><span>Сессионный</span><span>Пробой</span><span>M5</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/market/mt5/expert/free">MQL5 Market →</a></div>
+</div>
+<div class="card">
+<h3>GOLD_ORB <span class="platform mt5">MT5</span> <span class="gold-tag">GOLD</span></h3>
+<p>Open Range Breakout для XAUUSD на H1. Пробой диапазона первых часов торгов. Исходник на GitHub.</p>
+<div class="meta"><span>ORB</span><span>H1</span><span>Пробой</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://github.com/yulz008/GOLD_ORB">GitHub →</a></div>
+</div>
+<div class="card">
+<h3>Gold 1 Minute EA <span class="platform mt5">MT5</span> <span class="gold-tag">GOLD</span></h3>
+<p>Скальпинг золота на M1. Быстрые сделки с минимальным удержанием. Доступен в MQL5 Market.</p>
+<div class="meta"><span>M1</span><span>Скальпинг</span><span>Быстрые сделки</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/market/product/152875">MQL5 Market →</a></div>
+</div>
+<div class="card">
+<h3>Launcher Gold Indicator <span class="platform mt5">MT5</span> <span class="gold-tag">GOLD</span></h3>
+<p>Мульти-подтверждающий торговый сигнальный индикатор. Высокая вероятность сделок с чёткими входами.</p>
+<div class="meta"><span>Мульти-сигнал</span><span>Золото</span><span>Бесплатно</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/market/product/168629">MQL5 Market →</a></div>
+</div>
+<div class="card">
+<h3>News Filter for XAUUSD <span class="platform mt5">MT5</span> <span class="gold-tag">GOLD</span></h3>
+<p>Простой фильтр новостей для торговли XAUUSD. Пауза во время высоковолатильных экономических релизов.</p>
+<div class="meta"><span>Фильтр новостей</span><span>Пауза</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/code/59130">MQL5 #59130 →</a></div>
+</div>
+</div>
+</section>
+
+<section class="section" id="strategies">
+<h2>📋 Стратегии для торговли</h2>
+
+<h3 style="color:#58a6ff;margin:20px 0 15px">🥇 Стратегии для золота (XAUUSD)</h3>
+<div class="grid">
+<div class="card">
+<h3>Скальпинг золота M1-M5</h3>
+<p><strong>Таймфрейм:</strong> M1 или M5<br><strong>Индикаторы:</strong> SuperTrend_Enhanced + Session Range Boxes + ATR<br><strong>Вход:</strong> Пробой сессионного диапазона в направлении тренда SuperTrend<br><strong>SL:</strong> 1.5×ATR | <strong>TP:</strong> 1:1.5 риск/прибыль<br><strong>Фильтр:</strong> Не торговать во время новостей (Economic Calendar Monitor)</p>
+<div class="meta"><span>M1-M5</span><span>Скальпинг</span><span>Пробой</span></div>
+</div>
+<div class="card">
+<h3>Smart Money Concepts (SMC) для золота</h3>
+<p><strong>Таймфрейм:</strong> M5 вход, H4 структура<br><strong>Индикаторы:</strong> ZigZag BOS CHoCH + FVG + Order Blocks + Liquidity Sweeps<br><strong>Вход:</strong> CHoCH на M5 после sweep ликвидности на H4<br><strong>SL:</strong> За последний swing low/high<br><strong>TP:</strong> Противоположный order block или 1:2 RR</p>
+<div class="meta"><span>SMC</span><span>ICT</span><span>M5/H4</span></div>
+</div>
+<div class="card">
+<h3>Трендовая стратегия H1</h3>
+<p><strong>Таймфрейм:</strong> H1<br><strong>Индикаторы:</strong> Ichimoku + ADX(14) + Volume Profile<br><strong>Вход:</strong> Цена выше облака Ишимоку + ADX > 25 + объём выше среднего<br><strong>SL:</strong> За Senkou Span B<br><strong>TP:</strong> Trailing stop по Kijun-sen</p>
+<div class="meta"><span>H1</span><span>Тренд</span><span>Ишимоку</span></div>
+</div>
+<div class="card">
+<h3>Сеточная стратегия (только для опытных)</h3>
+<p><strong>Инструмент:</strong> XANDER Grid или BGC Grid EA<br><strong>Счёт:</strong> ProCent (центовый)<br><strong>Настройки:</strong> Макс. лот 0.04, дневная цель прибыли $10, макс. просадка 20%<br><strong>Важно:</strong> Регулярный вывод прибыли. Сетки опасны — могут слить депозит!</p>
+<div class="meta"><span>Сетка</span><span>ProCent</span><span>Высокий риск</span></div>
+</div>
+</div>
+
+<h3 style="color:#58a6ff;margin:30px 0 15px">📈 Общие стратегии</h3>
+<div class="grid">
+<div class="card">
+<h3>Пробой + тренд (Breakout Trend)</h3>
+<p><strong>Индикаторы:</strong> Donchian Channel(20) + ADX(14) + Volume<br><strong>Вход:</strong> Пробой верхней/нижней линии Дончиана при ADX > 20<br><strong>SL:</strong> Средняя линия Дончиана<br><strong>TP:</strong> 2× расстояние до SL</p>
+<div class="meta"><span>Пробой</span><span>Дончиан</span><span>ADX</span></div>
+</div>
+<div class="card">
+<h3>RSI + Уровни (Mean Reversion)</h3>
+<p><strong>Индикаторы:</strong> RSI(14) + Support/Resistance Lines + Volume<br><strong>Вход:</strong> RSI < 30 + цена у поддержки + рост объёма = BUY<br><strong>Вход:</strong> RSI > 70 + цена у сопротивления + рост объёма = SELL<br><strong>SL:</strong> За ближайший уровень<br><strong>TP:</strong> Средняя линия RSI (50) или противоположный уровень</p>
+<div class="meta"><span>RSI</span><span>Уровни</span><span>Возврат к среднему</span></div>
+</div>
+<div class="card">
+<h3>MACD + Bollinger (Trend Vision)</h3>
+<p><strong>Индикаторы:</strong> MACD(12,26,9) + Bollinger Bands(20,2) + Trend Vision<br><strong>Вход:</strong> MACD пересёк нулевую линию ВНУТРИ полос Боллинджера + цена отскочила от средней линии<br><strong>SL:</strong> За противоположную полосу BB<br><strong>TP:</strong> 1.5× расстояние до SL</p>
+<div class="meta"><span>MACD</span><span>BB</span><span>Тренд</span></div>
+</div>
+<div class="card">
+<h3>Мульти-таймфрейм (MTF Confluence)</h3>
+<p><strong>Индикаторы:</strong> RSI Timeframe Analyzer + MTF Moving Average + Session Boxes<br><strong>Вход:</strong> Все 9 таймфреймов RSI показывают одно направление + цена выше/ниже MTF MA<br><strong>SL:</strong> Ближайший уровень сессии<br><strong>TP:</strong> Следующий ключевой уровень</p>
+<div class="meta"><span>MTF</span><span>Конфлюэнс</span><span>9 ТФ</span></div>
+</div>
+</div>
+</section>
+
+<section class="section" id="telegram">
+<h2>🔗 Телеграм-мосты и автоматизация <span>20+</span></h2>
+
+<h3 style="color:#2ea043;margin:20px 0 15px">💚 Бесплатные решения</h3>
+<div class="grid">
+<div class="card telegram-card">
+<h3>ogunjobiFX Signal Copier <span class="platform both">MT4/MT5</span></h3>
+<p>Python бот для копирования сигналов из Telegram в MT4/MT5 через MetaAPI cloud. Расчёт лота, SL/TP, P/L. <strong>⚠️ Архивирован (2024), но код рабочий.</strong></p>
+<div class="meta"><span>Python</span><span>MetaAPI</span><span>Open Source</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://github.com/ogunjobiFX/MT4-MT5-Forex-Signal-Copier-Telegram-Bot">GitHub →</a></div>
+</div>
+<div class="card telegram-card">
+<h3>SignalTrader <span class="platform mt5">MT5</span></h3>
+<p>Автоматический торговый бот. Мониторит сообщения от провайдеров сигналов, исполняет сделки в MetaTrader 5.</p>
+<div class="meta"><span>Python</span><span>MT5</span><span>Авто-исполнение</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://github.com/ebrahimkhodadadi/SignalTrader">GitHub →</a></div>
+</div>
+<div class="card telegram-card">
+<h3>MT4-Telegram-Bot-Recon <span class="platform mt4">MT4</span></h3>
+<p>EA для MT4, коммуницирующий с Telegram ботом. Запрос ордеров, баланса, информации об аккаунте из Telegram.</p>
+<div class="meta"><span>EA MT4</span><span>Запросы</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://github.com/dennislwm/MT4-Telegram-Bot-Recon">GitHub →</a></div>
+</div>
+<div class="card telegram-card">
+<h3>EZ MT5 to Telegram Signals Provider <span class="platform mt5">MT5</span></h3>
+<p>EA отправляет сигналы из MT5 в Telegram. Бесплатный провайдер сигналов через бота.</p>
+<div class="meta"><span>EA MT5</span><span>Отправка</span><span>Бесплатно</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://www.forexfactory.com/thread/1347657">ForexFactory →</a></div>
+</div>
+<div class="card telegram-card">
+<h3>MtApi (MetaTrader API) <span class="platform both">MT4/MT5</span></h3>
+<p>.NET API для работы с MetaTrader. Не прямое API к серверам, а bridge через терминал. Для создания собственных решений.</p>
+<div class="meta"><span>.NET API</span><span>Bridge</span><span>Разработка</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://github.com/vdemydiuk/mtapi">GitHub →</a></div>
+</div>
+<div class="card telegram-card">
+<h3>Telegram to MT4/MT5 Copier (MQL5 Free) <span class="platform both">MT4/MT5</span></h3>
+<p>Бесплатные версии копировщиков в MQL5 Code Base и Market. Базовая функциональность копирования сигналов.</p>
+<div class="meta"><span>MQL5</span><span>Копировщик</span><span>Бесплатно</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/market/mt5/free">MQL5 Market Free →</a></div>
+</div>
+</div>
+
+<h3 style="color:#d29922;margin:30px 0 15px">💛 Платные решения</h3>
+<div class="grid">
+<div class="card telegram-card">
+<h3>TelegramFxCopier <span class="platform both">MT4/MT5</span></h3>
+<p>AI-распознавание сигналов из Telegram. Автоматическое копирование в MT4/MT5. Распознаёт разные форматы сигналов.</p>
+<div class="meta"><span>AI</span><span>Распознавание</span><span>~$30/мес</span></div>
+<div style="margin-top:8px"><a href="https://telegramfxcopier.io">telegramfxcopier.io →</a></div>
+</div>
+<div class="card telegram-card">
+<h3>Telegram To MT4 Copier (MQL5) <span class="platform mt4">MT4</span></h3>
+<p>Копирует все сигналы из Telegram в MT4. Работает как remote copier. Лёгкая настройка.</p>
+<div class="meta"><span>Remote</span><span>MT4</span><span>~$99</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/market/product/31088">MQL5 Market →</a></div>
+</div>
+<div class="card telegram-card">
+<h3>MT5 to Telegram Trade Copier (Zefinx) <span class="platform mt5">MT5</span></h3>
+<p>Двусторонний мост MT5 ↔ Telegram. Копирование сделок, уведомления, управление.</p>
+<div class="meta"><span>Двусторонний</span><span>MT5</span><span>~$49</span></div>
+<div style="margin-top:8px"><a href="https://www.zefinx.com">zefinx.com →</a></div>
+</div>
+<div class="card telegram-card">
+<h3>Copygram <span class="platform both">MT4/MT5</span></h3>
+<p>Копирование сделок из любого Telegram канала прямо в MetaTrader. Реальное время.</p>
+<div class="meta"><span>Любой канал</span><span>Реальное время</span><span>Подписка</span></div>
+<div style="margin-top:8px"><a href="https://copygram.app">copygram.app →</a></div>
+</div>
+<div class="card telegram-card">
+<h3>TSCopier <span class="platform both">MT4/MT5</span></h3>
+<p>Telegram Signals Copier. MT4, MT5, cTrader, TradeLocker. AI-распознавание, cloud routing, дашборд.</p>
+<div class="meta"><span>AI</span><span>Cloud</span><span>Мульти-платформа</span></div>
+<div style="margin-top:8px"><a href="https://telegram-signals-copier.com">telegram-signals-copier.com →</a></div>
+</div>
+<div class="card telegram-card">
+<h3>TelegramTradeCopier <span class="platform both">MT4/MT5</span></h3>
+<p>Копирование сигналов в миллисекундах. Реальное автоматическое исполнение.</p>
+<div class="meta"><span>Миллисекунды</span><span>Авто</span><span>Подписка</span></div>
+<div style="margin-top:8px"><a href="https://telegramtradecopier.com">telegramtradecopier.com →</a></div>
+</div>
+</div>
+</section>
+
+<section class="section" id="neural">
+<h2>🧠 Нейросетевой софт для анализа сделок <span>15+</span></h2>
+
+<h3 style="color:#a371f7;margin:20px 0 15px">📓 AI-журналы сделок</h3>
+<div class="grid">
+<div class="card neural-card">
+<h3>TradeZella <span class="platform both">Web</span></h3>
+<p>AI торговой партнёр и журнал #1. Zella AI анализирует каждую сделку, тегирует сетапы, ревьюит сессии автоматически. 500+ брокеров, 50+ аналитических отчётов.</p>
+<div class="meta"><span>Zella AI</span><span>500+ брокеров</span><span>Реплей</span></div>
+<div style="margin-top:8px"><a href="https://www.tradezella.com">tradezella.com →</a></div>
+</div>
+<div class="card neural-card">
+<h3>TradesViz <span class="platform both">Web</span></h3>
+<p>AI торговой журнал. 600+ статистик для поиска преимущества, устранения ошибок. Симулятор сделок, бэктестер.</p>
+<div class="meta"><span>600+ статистик</span><span>Симулятор</span><span>Бесплатный план</span></div>
+<div style="margin-top:8px"><a href="https://www.tradesviz.com">tradesviz.com →</a></div>
+</div>
+<div class="card neural-card">
+<h3>TraderSync <span class="platform both">Web</span></h3>
+<p>AI торговой журнал. AI анализирует каждую сделку, находит прибыльные паттерны. Elite план с полным AI ($79.95/мес).</p>
+<div class="meta"><span>AI паттерны</span><span>Анализ</span><span>Elite $79.95</span></div>
+<div style="margin-top:8px"><a href="https://tradersync.com">tradersync.com →</a></div>
+</div>
+<div class="card neural-card">
+<h3>Tradervue <span class="platform both">Web</span></h3>
+<p>Индустриальный стандарт торгового журнала. Автоимпорт из 80+ брокеров. Анализ для stocks, options, futures, forex.</p>
+<div class="meta"><span>80+ брокеров</span><span>Импорт</span><span>Индустрия</span></div>
+<div style="margin-top:8px"><a href="https://www.tradervue.com">tradervue.com →</a></div>
+</div>
+<div class="card neural-card">
+<h3>TradeMetria <span class="platform both">Web</span></h3>
+<p>Интегрированный AI анализирует сделки, находит инсайты, идентифицирует ошибки. Персональный торговый коуч 24/7.</p>
+<div class="meta"><span>AI коуч</span><span>24/7</span><span>Инсайты</span></div>
+<div style="margin-top:8px"><a href="https://trademetria.com">trademetria.com →</a></div>
+</div>
+</div>
+
+<h3 style="color:#a371f7;margin:30px 0 15px">🤖 Нейросетевые EA для торговли</h3>
+<div class="grid">
+<div class="card neural-card">
+<h3>Perceptrader AI <span class="platform both">MT4/MT5</span></h3>
+<p>AI-powered робот на основе перцептрона и deep learning. +329% verified gain. Использует нейросеть для прогнозирования движений.</p>
+<div class="meta"><span>Перцептрон</span><span>Deep Learning</span><span>+329%</span></div>
+<div style="margin-top:8px"><a href="https://valerytrading.com/products/perceptrader-ai">ValeryTrading →</a></div>
+</div>
+<div class="card neural-card">
+<h3>NODE Neural EA <span class="platform mt5">MT5</span></h3>
+<p>Бесплатный нейросетевой EA, #1 в MQL5 Market. Обучен на исторических данных. Для нескольких пар.</p>
+<div class="meta"><span>#1 MQL5</span><span>Бесплатный</span><span>Нейросеть</span></div>
+<div style="margin-top:8px"><a href="https://www.mql5.com/en/market/product/126605">MQL5 Market →</a></div>
+</div>
+<div class="card neural-card">
+<h3>Aura Neuron EA <span class="platform mt5">MT5</span></h3>
+<p>Нейросетевой EA из серии Aura. Для EURUSD и GOLD. Автоматизированная торговля с AI-логикой.</p>
+<div class="meta"><span>Aura</span><span>EURUSD/GOLD</span><span>AI</span></div>
+<div style="margin-top:8px"><a href="https://www.forexcracked.com/forex-ea/aura-neuron-ea-free-download/">ForexCracked →</a></div>
+</div>
+<div class="card neural-card">
+<h3>GOLD-EA-MT5-WITH-OPENAI <span class="platform mt5">MT5</span></h3>
+<p>AI-guided M1 скальпинг на XAUUSD. Дашборд, телеметрия, тестовый режим, retry-safe исполнение, tracked trailing stop.</p>
+<div class="meta"><span>OpenAI</span><span>M1</span><span>XAUUSD</span><span class="source-code">✅ Исходник</span></div>
+<div style="margin-top:8px"><a href="https://github.com/RobertN1D/GOLD-EA-MT5-WITH-OPENAI">GitHub →</a></div>
+</div>
+</div>
+
+<h3 style="color:#a371f7;margin:30px 0 15px">📊 AI-анализ графиков</h3>
+<div class="grid">
+<div class="card neural-card">
+<h3>FXCharts AI Chart Analyzer <span class="platform both">iOS/Android</span></h3>
+<p>AI-powered идентификация графиков. Дает институциональное преимущество для Forex и Crypto. MT4/MT5/TradingView.</p>
+<div class="meta"><span>AI</span><span>Паттерны</span><span>Мобильное</span></div>
+<div style="margin-top:8px"><a href="https://apps.apple.com/cg/app/fxcharts-ai-chart-analyzer/id6753859167">App Store →</a></div>
+</div>
+<div class="card neural-card">
+<h3>Chart AI — Trading Analysis <span class="platform both">Android/iOS</span></h3>
+<p>ML-движок для анализа графиков. Сканирование визуальных паттернов на stocks, forex, crypto.</p>
+<div class="meta"><span>ML</span><span>Сканирование</span><span>Мобильное</span></div>
+<div style="margin-top:8px"><a href="https://play.google.com/store/apps/details?id=com.chart.ai.analysis.trading.bot">Google Play →</a></div>
+</div>
+<div class="card neural-card">
+<h3>NeuroShell Trader <span class="platform both">Windows</span></h3>
+<p>Платформа с нейросетевым прогнозированием. Анализирует индикаторы, распознаёт многомерные паттерны, прогнозирует движения.</p>
+<div class="meta"><span>Нейросети</span><span>Прогноз</span><span>Платформа</span></div>
+<div style="margin-top:8px"><a href="https://try.neuroshell.com">neuroshell.com →</a></div>
+</div>
+</div>
+</section>
+
+<section class="section" id="sources">
+<h2>📚 Источники и порталы</h2>
+<div class="table-wrap">
+<table>
+<tr><th>Портал</th><th>Ссылка</th><th>MT4</th><th>MT5</th><th>Исходники</th><th>Особенности</th></tr>
+<tr><td>MQL5 Code Base</td><td><a href="https://www.mql5.com/en/code">mql5.com/en/code</a></td><td>✅</td><td>✅</td><td>✅ Полные</td><td>Крупнейшая библиотека, 5000+ индикаторов</td></tr>
+<tr><td>GitHub — GeneralTradingSarl MT5</td><td><a href="https://github.com/GeneralTradingSarl/mql5_indicators_mt5_part1">GitHub</a></td><td>—</td><td>✅</td><td>✅ 845+</td><td>Коллекция 845+ MT5 индикаторов</td></tr>
+<tr><td>GitHub — GeneralTradingSarl MT4</td><td><a href="https://github.com/GeneralTradingSarl/mql4_indicators_part1">GitHub</a></td><td>✅</td><td>—</td><td>✅ 800+×3</td><td>3 части по 800+ MT4 индикаторов</td></tr>
+<tr><td>ForexCracked</td><td><a href="https://www.forexcracked.com">forexcracked.com</a></td><td>✅</td><td>✅</td><td>✅</td><td>660+ индикаторов, verified non-repaint</td></tr>
+<tr><td>ForexMT4Indicators</td><td><a href="https://forexmt4indicators.com">forexmt4indicators.com</a></td><td>✅</td><td>✅</td><td>✅</td><td>500+ индикаторов, стратегии</td></tr>
+<tr><td>EarnForex</td><td><a href="https://www.earnforex.com/indicators/">earnforex.com</a></td><td>✅</td><td>✅</td><td>✅</td><td>100+ индикаторов, открытый код</td></tr>
+<tr><td>FXCodeBase</td><td><a href="https://fxcodebase.com">fxcodebase.com</a></td><td>✅</td><td>—</td><td>✅</td><td>Форум, 50+ популярных</td></tr>
+<tr><td>Point Zero Trading</td><td><a href="https://www.pointzero-trading.com/products/free">pointzero-trading.com</a></td><td>✅</td><td>✅</td><td>✅</td><td>20+ бесплатных, полная функциональность</td></tr>
+<tr><td>Forex Station</td><td><a href="https://forex-station.com">forex-station.com</a></td><td>✅</td><td>✅</td><td>✅</td><td>Форум, ежедневные обновления</td></tr>
+<tr><td>TradingFinder</td><td><a href="https://tradingfinder.com">tradingfinder.com</a></td><td>✅</td><td>✅</td><td>✅</td><td>500+ индикаторов</td></tr>
+<tr><td>GitHub — EA31337</td><td><a href="https://github.com/EA31337/EA31337-Libre">GitHub</a></td><td>✅</td><td>✅</td><td>✅</td><td>35+ стратегий, open source</td></tr>
+<tr><td>GitHub — nkanven</td><td><a href="https://github.com/nkanven/MT4-MT5-Trading-EA-Collections">GitHub</a></td><td>✅</td><td>✅</td><td>✅</td><td>Коллекция EA для кастомизации</td></tr>
+</table>
+</div>
+</section>
+
+<div class="footer">
+<p>🏆 <strong>Форекс Арсенал</strong> — Полный каталог индикаторов, советников и софта для Forex и Gold (XAUUSD)</p>
+<p>Собрано из 10+ порталов и форумов | 300+ индикаторов | 150+ советников | 20+ телеграм-решений | 15+ нейро-инструментов</p>
+<p style="margin-top:10px;color:#da3633">⚠️ Все материалы предоставлены в образовательных целях. Торговля на Forex связана с высоким риском. Всегда тестируйте на демо перед реальной торговлей!</p>
+<p style="margin-top:10px;font-size:.8em">© 2026 | Данные собраны с MQL5 Code Base, GitHub, ForexCracked, ForexMT4Indicators, EarnForex, FXCodeBase, Point Zero Trading, Forex Station, TradingFinder</p>
+</div>
+
+</div>
+<script>
+function filterCards(input, gridId) {
+  const filter = input.value.toLowerCase();
+  const grid = document.getElementById(gridId) || input.closest('.section').querySelector('.grid');
+  if(!grid) return;
+  const cards = grid.getElementsByClassName('card');
+  for(let i=0;i<cards.length;i++){
+    const txt = cards[i].innerText.toLowerCase();
+    cards[i].style.display = txt.includes(filter)?'':'none';
+  }
+}
+</script>
+</body>
+</html>

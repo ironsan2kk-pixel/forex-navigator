@@ -1,0 +1,81 @@
+=================================================================
+                     ФОРЕКС АРСЕНАЛ
+        Полный каталог индикаторов, советников и софта
+=================================================================
+
+📊 ИСТОЧНИКИ (все ссылки для скачивания):
+
+1️⃣ MQL5 CODE BASE — 5000+ индикаторов и советников
+   MT4: https://www.mql5.com/en/code/mt4
+   MT5: https://www.mql5.com/en/code/mt5
+   
+2️⃣ GITHUB КОЛЛЕКЦИИ (исходники!):
+   GeneralTradingSarl MT5 (845+ индикаторов):
+     https://github.com/GeneralTradingSarl/mql5_indicators_mt5_part1
+   GeneralTradingSarl MT4 (800+ × 3 части):
+     https://github.com/GeneralTradingSarl/mql4_indicators_part1
+     https://github.com/GeneralTradingSarl/mql4_indicators_part2
+     https://github.com/GeneralTradingSarl/mql4_indicators_part3
+   EA31337 Libre (35+ стратегий, open source):
+     https://github.com/EA31337/EA31337-Libre
+   PeterThomet MT Tools (448⭐):
+     https://github.com/peterthomet/MetaTrader-5-and-4-Tools
+
+3️⃣ FOREXCRACKED — 660+ индикаторов:
+   https://www.forexcracked.com
+
+4️⃣ EARN FOREX — 100+ индикаторов:
+   https://www.earnforex.com/indicators/
+
+5️⃣ POINT ZERO TRADING:
+   https://www.pointzero-trading.com/products/free
+
+6️⃣ FOREXMT4 INDICATORS:
+   https://forexmt4indicators.com
+
+🥇 ТОП-10 ИНДИКАТОРОВ ДЛЯ ЗОЛОТА (XAUUSD):
+   1. SuperTrend_Enhanced (MT5 #61652)
+   2. Session Range Boxes (MT5 #69586)
+   3. Institutional DXY Overlay (MT5 #71100)
+   4. ZigZag BOS CHoCH Detection (MT5 #65980)
+   5. Dynamic Fair Value Gap (MT4 #73458)
+   6. Institutional ICT Killzones (MT4 #71073)
+   7. HTF Reversal Divergences (MT5 #71611)
+   8. Volume Profile (EarnForex)
+   9. Currency Strength Meter
+   10. Fibonacci Confluence Zone Finder (MT4 #72219)
+
+🥇 ТОП-10 СОВЕТНИКОВ ДЛЯ ЗОЛОТА:
+   1. Quantum XAUUSD Silver Trader (MT5 #73622)
+   2. MSNR v5.31Plus AEU (MT5 #73680)
+   3. XANDER Grid XAUUSD (MT5 #71776)
+   4. ExMachina SafeScalping (MT5 #70052)
+   5. GOLD_ORB (GitHub: yulz008)
+   6. Nyao Scalper v42 (GitHub: elrizwiraswara)
+   7. Gold 1 Minute EA (MQL5 Market)
+   8. EA31337 Libre (GitHub)
+   9. RSI Grid EA Pro (MT5 #71700)
+   10. KSQ Fair Value Gap EA (MT5 #71467)
+
+🔗 ТЕЛЕГРАМ-МОСТЫ (бесплатные):
+   - ogunjobiFX Signal Copier (GitHub, Python+MetaAPI)
+   - SignalTrader (GitHub: ebrahimkhodadadi)
+   - MT4-Telegram-Bot-Recon (GitHub: dennislwm)
+   - EZ MT5 to Telegram (ForexFactory)
+
+🔗 ТЕЛЕГРАМ-МОСТЫ (платные):
+   - TelegramFxCopier (~$30/мес)
+   - Telegram To MT4 Copier (MQL5 Market, ~$99)
+   - MT5 to Telegram Trade Copier (Zefinx, ~$49)
+   - Copygram (подписка)
+   - TSCopier (AI + Cloud)
+
+🧠 НЕЙРОСЕТЕВОЙ СОФТ:
+   - TradeZella (AI журнал, 500+ брокеров)
+   - TradesViz (600+ статистик)
+   - Perceptrader AI (Deep Learning, +329%)
+   - NODE Neural EA (#1 в MQL5 Market, бесплатный)
+   - GOLD-EA-MT5-WITH-OPENAI (GitHub)
+   - Prime Quantum AI (MT5 #72527, Claude/GPT)
+   - NeuroShell Trader
+   - FXCharts AI Chart Analyzer
